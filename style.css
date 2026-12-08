@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #100d19;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 350px;
+    padding: 25px;
+    background: #1c1729;
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.2);
+}
+
+.display {
+    height: 120px;
+    background: #100d19;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.previous-number {
+    color: #999;
+    font-size: 18px;
+    min-height: 25px;
+}
+
+.current-number {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+.number {
+    background: #302942;
+    color: white;
+}
+
+.operator {
+    background: #673ab7;
+    color: white;
+}
+
+.special {
+    background: #44315f;
+    color: #d5baff;
+}
+
+.equal {
+    background: #a855f7;
+    color: white;
+    grid-row: span 2;
+    height: auto;
+}
+
+.zero {
+    grid-column: span 2;
+}
